@@ -127,31 +127,6 @@ J'apprends principalement par la pratique, les laboratoires et la réalisation d
   <tr>
     <td width="50%" valign="top">
 
-### 🏫 NexusSchool
-
-**School Management System**
-
-A school management platform built with Laravel, Filament and MySQL, with an emphasis on structured architecture and maintainability.
-
-**Stack:** PHP · Laravel · Filament · MySQL
-
-[↗ Explore repository](https://github.com/CyberSly0312/NexusSchool-version-1.0)
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🛒 ShopToo
-
-**E-commerce Backend**
-
-An e-commerce backend project built with Django REST Framework and PostgreSQL.
-
-**Stack:** Python · Django REST Framework · PostgreSQL
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
 
 ### 🛡️ Cybersecurity Labs
 
