@@ -121,7 +121,7 @@ J'apprends principalement par la pratique, les laboratoires et la réalisation d
 
 ---
 
-## `04 / Selected Projects`
+<!-- ## `04 / Selected Projects`
 
 <table>
   <tr>
@@ -153,9 +153,9 @@ Experimenting with Linux, networking, virtualization, Windows Server and securit
   </tr>
 </table>
 
----
+--- -->
 
-## `05 / GitHub Analytics`
+## `04 / GitHub Analytics`
 
 <p align="center">
   <img src="./profile/stats.svg" height="170" alt="GitHub statistics"/>
