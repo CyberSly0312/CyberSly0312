@@ -149,7 +149,7 @@ Experimenting with Linux, networking, virtualization, Windows Server and securit
 
 **Tools:** VirtualBox · Docker · Wireshark · Snort
 
-    </td>
+   </td>
   </tr>
 </table>
 
