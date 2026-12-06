@@ -168,7 +168,7 @@ Experimenting with Linux, networking, virtualization, Windows Server and securit
 
 ---
 
-## `06 / Connect`
+## `05 / Connect`
 
 <p align="center">
   <a href="https://cybersly0312.github.io">Portfolio</a>
