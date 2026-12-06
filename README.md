@@ -40,7 +40,7 @@ My interests include Security Operations, Identity and Access Management, networ
 
 I enjoy learning by building, experimenting in labs and working on practical technical projects.
 
-    </td>
+  </td>
     <td width="50%" valign="top">
 
 ### 🇫🇷 Français
@@ -51,7 +51,7 @@ Mes centres d'intérêt incluent les opérations de sécurité, la gestion des i
 
 J'apprends principalement par la pratique, les laboratoires et la réalisation de projets techniques.
 
-    </td>
+   </td>
   </tr>
 </table>
 
