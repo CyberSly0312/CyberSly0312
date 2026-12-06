@@ -138,7 +138,7 @@ Practical learning through cybersecurity challenges, labs and security exercises
 
 [↗ View TryHackMe profile](https://tryhackme.com/p/BoldGuy)
 
-    </td>
+  </td>
     <td width="50%" valign="top">
 
 ### 🧪 Personal Labs
